@@ -1,5 +1,3 @@
-# Creating a Plugin with the framework
-
 ### Include Framework in your project
 
 In Maven you can add the dependency with:
