@@ -9,6 +9,8 @@ In Maven you can add the dependency with:
             <scope>compile</scope>
         </dependency>
 ```
+Unfortunately a maven repository is not available at this time.
+
 Framework classes should be included in the final jar.
 Replace the `<version>` number with the [Newest Version](https://github.com/Rsl1122/Abstract-Plugin-Framework/blob/master/AbstractPluginFramework/pom.xml#L6).
 
